@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>老周记猪脚饭 · 创立于一九六八</title>
+  <meta name="description" content="广州西关老字号猪脚饭。砂锅慢卤五小时，骨酥皮糯，一碗热气腾腾。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;500;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶栏：像店门口木牌，不抢首屏 -->
+  <header class="topbar">
+    <a class="topbar__brand" href="#top">
+      <span class="topbar__seal" aria-hidden="true">周</span>
+      <span class="topbar__name">老周记</span>
+    </a>
+    <nav class="topbar__nav" aria-label="页面导航">
+      <a href="#menu">今日卤味</a>
+      <a href="#story">店史</a>
+      <a href="#visit">找店</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ========== 首屏：实拍大图 + 左下压字 ========== -->
+    <section class="hero" aria-label="老周记猪脚饭首屏">
+      <div class="hero__media" role="img" aria-label="油亮冒热气的猪脚饭特写">
+        <img
+          src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1800&q=85"
+          alt="砂锅猪脚饭特写：卤汁油亮、皮糯骨酥，热气未散"
+          width="1800"
+          height="1200"
+          fetchpriority="high"
+        />
+        <div class="hero__vignette" aria-hidden="true"></div>
+        <div class="hero__steam" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__copy">
+        <p class="hero__year">
+          <span class="hero__year-line" aria-hidden="true"></span>
+          创立于一九六八 · 西关第三代
+        </p>
+        <h1 class="hero__title">
+          老周记<br />
+          <em>猪脚饭</em>
+        </h1>
+        <p class="hero__lead">
+          凌晨四点起锅。老火卤水养了五十多年，猪脚焖到骨缝透香——
+          不是快餐店那种浇汁，是整只落砂锅、慢火收浓的那一口。
+        </p>
+        <a class="hero__cta" href="#visit">来吃一碗热的 →</a>
+      </div>
+
+      <!-- 右下角像木戳印章 -->
+      <aside class="hero__stamp" aria-hidden="true">
+        <span>正宗</span>
+        <span>砂锅卤</span>
+      </aside>
+    </section>
+
+    <!-- ========== 菜单：斜切重叠，非卡片栅格 ========== -->
+    <section class="menu" id="menu">
+      <div class="menu__head">
+        <p class="section-kicker">今日灶台</p>
+        <h2 class="section-title">一锅卤水<br />几样老味道</h2>
+        <p class="menu__note">
+          价目随行就市，以店内手写板为准。<br />
+          猪脚每日限量，傍晚常售罄。
+        </p>
+      </div>
+
+      <div class="menu__stage">
+        <!-- 主菜：大图斜切 -->
+        <article class="dish dish--hero">
+          <div class="dish__photo dish__photo--slash">
+            <img
+              src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=85"
+              alt="招牌砂锅猪脚饭"
+              width="1200"
+              height="900"
+              loading="lazy"
+            />
+          </div>
+          <div class="dish__meta">
+            <h3>招牌砂锅猪脚饭</h3>
+            <p>前腿猪脚剔骨留筋，卤至皮糯不烂、筋韧带嚼。配青菜、油盐饭，卤汁另碗可加。</p>
+            <span class="dish__price">¥28 <small>起</small></span>
+          </div>
+        </article>
+
+        <!-- 侧菜：两张叠压 -->
+        <div class="menu__stack">
+          <article class="dish dish--stack">
+            <div class="dish__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=85"
+                alt="卤水拼盘"
+                width="700"
+                height="700"
+                loading="lazy"
+              />
+            </div>
+            <div class="dish__meta">
+              <h3>卤水拼盘</h3>
+              <p>猪脚、大肠、鸡蛋、豆腐干，一碟过瘾。</p>
+              <span class="dish__price">¥48</span>
+            </div>
+          </article>
+
+          <article class="dish dish--stack dish--offset">
+            <div class="dish__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=700&q=85"
+                alt="老火例汤"
+                width="700"
+                height="700"
+                loading="lazy"
+              />
+            </div>
+            <div class="dish__meta">
+              <h3>老火例汤</h3>
+              <p>每日一款，煲足三小时，不加味精。</p>
+              <span class="dish__price">¥12 <small>/碗</small></span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- 毛笔笔触分隔，不用 emoji -->
+      <div class="ink-divider" aria-hidden="true">
+        <svg viewBox="0 0 400 40" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 22 C60 8, 120 32, 180 18 S280 6, 392 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+          <path d="M40 28 C90 20, 140 30, 200 22" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.3"/>
+        </svg>
+      </div>
+
+      <ul class="menu__board" aria-label="其余价目">
+        <li><span>卤大肠饭</span><span>¥26</span></li>
+        <li><span>卤蛋加料</span><span>¥3</span></li>
+        <li><span>青菜一份</span><span>¥8</span></li>
+        <li><span>酸萝卜（奉送）</span><span>—</span></li>
+      </ul>
+    </section>
+
+    <!-- ========== 店史：老照片 + 传承 ========== -->
+    <section class="story" id="story">
+      <div class="story__layout">
+        <figure class="story__photo">
+          <img
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80"
+            alt="早年门店街景留影（复古色调）"
+            width="1000"
+            height="1200"
+            loading="lazy"
+          />
+          <figcaption>
+            一九七〇年代 · 西关十八甫附近旧址<br />
+            <em>（后人翻拍留存）</em>
+          </figcaption>
+        </figure>
+
+        <div class="story__text">
+          <p class="section-kicker">老字号</p>
+          <h2 class="section-title">一锅卤水<br />传了三代人</h2>
+          <div class="story__body">
+            <p>
+              一九六八年，周伯在西关巷口支起一口砂锅。那时没有招牌灯箱，
+              只在木板上用毛笔写了四个字——「老周记」。
+            </p>
+            <p>
+              卤水从不倒净。每日滤渣添料，香料比例仍按祖父口传：桂皮、八角、草果、甘草，
+              再加一勺陈年老卤打底。猪脚要选本地黑猪前腿，凌晨四点进货，七点开档。
+            </p>
+            <p>
+              如今第三代守灶。店面换了两次，地址挪过一条街——
+              卤汤锅没换，那口「老」还在。
+            </p>
+          </div>
+          <dl class="story__facts">
+            <div>
+              <dt>创立</dt>
+              <dd>1968</dd>
+            </div>
+            <div>
+              <dt>传承</dt>
+              <dd>三代</dd>
+            </div>
+            <div>
+              <dt>卤制</dt>
+              <dd>5 小时</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 找店：地址 + 时间 + 门店照 ========== -->
+    <section class="visit" id="visit">
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="section-kicker">找店</p>
+          <h2 class="section-title">来吃一碗<br />趁热的</h2>
+
+          <address class="visit__address">
+            <strong>广州市荔湾区逢源路 128 号</strong>
+            <span>（近多宝路，骑楼下黑漆木牌）</span>
+          </address>
+
+          <div class="visit__hours">
+            <h3>营业时间</h3>
+            <ul>
+              <li><span>周一至周六</span><span>07:00 – 20:30</span></li>
+              <li><span>周日</span><span>07:00 – 15:00</span></li>
+              <li class="visit__tip">猪脚约下午四点售罄，欲购从速</li>
+            </ul>
+          </div>
+
+          <p class="visit__phone">
+            订座电话
+            <a href="tel:02081881268">020-8188 1268</a>
+          </p>
+        </div>
+
+        <figure class="visit__store">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+            alt="老周记门店外观实拍"
+            width="1200"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption>门楣「老周记」为祖父手书拓印，夜里只开一盏暖黄灯。</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">老周记猪脚饭</p>
+      <p class="footer__meta">创立于一九六八 · 广州西关</p>
+      <p class="footer__copy">© 1968–2026 老周记 · 本页为品牌展示样例</p>
+    </div>
+  </footer>
+
+  <script>
+    // 轻微视差：首屏图随滚动上移一点点，增加实拍「压在眼前」感
+    (function () {
+      const media = document.querySelector(".hero__media img");
+      if (!media || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      let ticking = false;
+      window.addEventListener("scroll", () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const y = Math.min(window.scrollY * 0.18, 80);
+          media.style.transform = "translate3d(0," + y + "px,0) scale(1.06)";
+          ticking = false;
+        });
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
